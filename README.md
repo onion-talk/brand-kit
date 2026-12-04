@@ -13,6 +13,9 @@
 | **App Badge (`oniontalk-badge.svg`)** | <img src="./icons/oniontalk-badge.svg" width="72" alt="Badge" /> | [`icons/oniontalk-badge.svg`](./icons/oniontalk-badge.svg) | App Launcher Tile, Vault Unlock/Create Hero, Browser Favicon, Social Avatars |
 | **Minimal Mark (`oniontalk-mark.svg`)** | <img src="./icons/oniontalk-mark.svg" width="72" alt="Mark" /> | [`icons/oniontalk-mark.svg`](./icons/oniontalk-mark.svg) | True negative-space `<mask>` cutout — adapts cleanly across dark (`#0A0E14`) and light (`#F8FAFC`) surfaces, Sidebar Header &amp; Empty State |
 | **Android Adaptive Vectors** | <img src="./icons/oniontalk-logo-512.png" width="72" alt="Android 512" /> | [`android/`](./android/) | `ic_launcher_background.xml`, `ic_launcher_foreground.xml`, `ic_launcher_monochrome.xml` (Material You) &amp; `ic_stat_oniontalk.xml` (24dp Status Bar) |
+| **Google Play Full-Bleed (`512×512`)** | <img src="./icons/oniontalk-playstore-512.png" width="72" alt="Play Store 512" /> | [`icons/oniontalk-playstore-512.png`](./icons/oniontalk-playstore-512.png) | Opaque RGB `512×512` store icon (zero corner alpha per Play Console spec) |
+| **App Store &amp; Org Avatar (`1024×1024`)** | <img src="./icons/oniontalk-appstore-org-1024.png" width="72" alt="App Store 1024" /> | [`icons/oniontalk-appstore-org-1024.png`](./icons/oniontalk-appstore-org-1024.png) | Opaque 24-bit RGB `1024×1024` master for Apple `AppIcon.appiconset` &amp; GitHub Org Avatar |
+| **Feature Graphic (`1024×500`)** | <img src="./icons/oniontalk-feature-banner-1024x500.png" width="120" alt="Feature Banner" /> | [`icons/oniontalk-feature-banner-1024x500.png`](./icons/oniontalk-feature-banner-1024x500.png) | Google Play Feature Graphic, OpenGraph (`og:image`) &amp; social header banner |
 
 ---
 

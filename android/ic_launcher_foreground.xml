@@ -5,11 +5,16 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Maps [16..240] (224x224) of oniontalk-badge.svg onto [18..90] (72x72dp) keeping 100% inside 66dp safe circle -->
     <group
-        android:scaleX="0.295"
-        android:scaleY="0.295"
-        android:translateX="16.24"
-        android:translateY="16.24">
+        android:scaleX="0.3214"
+        android:scaleY="0.3214"
+        android:translateX="12.86"
+        android:translateY="12.86">
+        <!-- Soft depth shadow matching feDropShadow(dy=6, flood=#0F0524@0.5) -->
+        <path
+            android:fillColor="#440F0524"
+            android:pathData="M128,49.5C136,91.5 196,101.5 196,149.5C196,183.5 166,205.5 128,205.5C114,205.5 104,203.5 96,199.5Q78,211.5 62,211.5Q74,199.5 76,183.5C65,173.5 60,162.5 60,149.5C60,101.5 120,91.5 128,49.5Z" />
         <path android:pathData="M128,44C136,86 196,96 196,144C196,178 166,200 128,200C114,200 104,198 96,194Q78,206 62,206Q74,194 76,178C65,168 60,157 60,144C60,96 120,86 128,44Z">
             <aapt:attr name="android:fillColor">
                 <gradient
